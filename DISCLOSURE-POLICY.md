@@ -1,66 +1,74 @@
-# Public Disclosure Policy
+Public Engineering Standard
 
-This repository explains SALARA's engineering evolution without exposing the material needed to reconstruct the product, its governed intelligence, evaluation corpora, or security controls.
+This repository documents SALARA's engineering evolution at the architectural, methodological, and evidence level.
 
-Two standing principles govern every publication:
+Its purpose is to make the work understandable and independently scrutinizable without turning the public record into an implementation guide. Implementation details, private evaluation material, operational information, and security-sensitive material remain outside this repository.
 
-> Explain the lesson, not the recipe.
+Two principles guide everything published here:
 
-> A number without its scope is a different number.
+Explain the lesson, not the recipe.
 
-## Public
+A number without its scope is a different number.
 
-The following may be published at an architectural or methodological level:
+What we publish
 
-- High-level SALARA, control-plane, OIP, and Runtime-cell architecture
-- Suggested Question Health with its review scope
-- Benchmark methodology and distinctions among signals
-- The OIP milestone sequence
-- Public-safe truth-safety categories
-- The production-shadow concept and its non-authoritative role
-- The AI-supported development and independent-review process
-- Dependency-ordered engineering lessons
+The public engineering record may include:
 
-## Public with qualification
+Architectural concepts and how they evolved
+Measured engineering results and their scope
+Benchmark methodology and evaluation principles
+Released capability milestones
+Failures, rejected approaches, and the lessons that followed
+Truth-safety concepts and fail-closed behavior
+Production-validation concepts and observed results
+Current limitations and open engineering questions
+The role of AI in SALARA's development and review process
 
-The following require an evidence boundary and prohibited interpretation wherever they appear:
+The objective is not to present a perfect development history. Corrections, rejected freezes, benchmark changes, and unresolved limitations are part of the record.
 
-- Known False Authority
-- Runtime AI calls
-- Execution Equivalence
-- Historical answerability percentages
-- Database-independent execution; disconnected-execution architecture only as a direction until dedicated public validation evidence is published
-- The authoring/control-plane database availability incident
-- Production-shadow observations
-- Compass One counts that could be mistaken for platform limits
+What requires qualification
 
-The [claim register](CLAIMS.md) supplies approved wording.
+Some findings are meaningful only when their evidence boundary travels with them.
 
-## Keep internal
+Examples include:
 
-The following are not public documentation material:
+Known False Authority
+Runtime AI Calls
+Execution Equivalence
+Historical answerability measurements
+Database-independent execution
+Production-shadow observations
+Compass One counts and evaluation results
 
-- Private keys, operator secrets, API keys, environment values, and database credentials
-- OIP binary or content, pack digests, trust bundles, Activation Descriptor content, signing payloads, and cryptographic implementation recipes
-- Evaluation corpora, holdout material, per-case results, corpus digests, and private timings
-- Normalizer logic, stopword lists, compiler grammar, rule matching, parser weaknesses, exploit recipes, and unremediated security findings
-- Assertion identifiers, tenant identifiers, correlation identifiers, result-digest values, ledger hashes, and private schemas
-- Deployment identifiers, hosting function names or grouping, burn-in mechanics, asset bundling, and prebuilt bridge internals
-- Internal logs, account information, private transcripts, and attack reproduction details
+For these claims, the repository states what was measured, under what conditions, and what the result does not establish.
 
-This list is a boundary, not a roadmap for future disclosure.
+The current approved language for major claims is maintained in the Public Claim Register.
 
-## Incident reporting and corrections
+What remains outside the public record
 
-Once public, repository issues are for documentation corrections. Code contributions are closed and are not accepted. Do not disclose sensitive security findings in a public issue. No private security-reporting channel is named until one is actually established.
+This repository does not publish material whose primary value would be reproducing SALARA's implementation, exposing private evaluation evidence, revealing operational details, or weakening security boundaries.
 
-## Editorial test
+That includes implementation-specific mechanics, private evaluation material, credentials and operational configuration, security-sensitive details, and internal evidence that is not necessary to understand the engineering lesson.
 
-Before publication, each passage should answer four questions:
+This boundary is intentional. The goal is transparency about what was built, what was observed, and why the architecture changed—not publication of the machinery required to reproduce it.
 
-1. Does it teach an architectural or measurement lesson?
-2. Is every number accompanied by its scope?
-3. Could the passage enable reconstruction, exploitation, or disclosure of private evidence?
-4. Does it distinguish observed evidence from general proof?
+Corrections
 
-If the third answer is yes, keep the detail internal. If any other answer is unclear, qualify or withhold the claim.
+Public issues may be used for documentation corrections.
+
+Code contributions are not accepted through this repository.
+
+Do not disclose sensitive security findings in a public issue.
+
+Before we publish a claim
+
+Every addition to this engineering record should answer four questions:
+
+What engineering lesson does this teach?
+Is every measurement accompanied by its scope?
+Does the passage distinguish observed evidence from a broader claim?
+Can the lesson be explained without publishing implementation or security-sensitive detail?
+
+If the evidence cannot support the wording, we qualify the claim.
+
+If the lesson cannot be explained safely, we keep the detail internal.
