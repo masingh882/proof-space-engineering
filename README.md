@@ -73,7 +73,7 @@ These are bounded claims. Their evidence bases and prohibited interpretations ar
 - SALARA has not published a normalized Organizational Answerability percentage.
 - The current results do not establish perfect accuracy, universal language coverage, or the absence of every possible truth-safety defect.
 - Execution Equivalence does not establish answerability.
-- Disconnected execution does not mean that every operational dependency disappears; it is qualified to already-released intelligence and the required local trust, activation, and runtime conditions.
+- The architecture is designed for disconnected execution of already-released intelligence under required local conditions, but dedicated public validation evidence has not yet been published for that capability claim.
 - Production-shadow observation is not automatic authority transfer or proof of every production condition.
 
 ## Benchmark interpretation
@@ -110,6 +110,4 @@ No private transcripts, attack reproductions, or sensitive review material are p
 
 ## Corrections
 
-Public issues, once the repository is published, are for documentation corrections. Code contributions are not accepted. Do not disclose sensitive security findings in a public issue. A dedicated private security-reporting channel has not yet been established.
-
-The repository is currently a local review artifact and has not been published.
+Public issues may be used for documentation corrections. Code contributions are not accepted. Do not disclose sensitive security findings in a public issue.

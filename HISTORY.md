@@ -100,15 +100,15 @@ This history is dependency-ordered rather than date-ordered. Dates will be added
 
 ## 9. Organizational Intelligence Pack — OIP-0
 
-**Question.** What should carry released executable intelligence across that separation?
+**Question.** Could a portable release artifact carry executable intelligence with deterministic identity?
 
-**Observed behavior.** Database resolution coupled execution to a control-plane dependency.
+**Observed behavior.** Independent review found a release-time timestamp that caused identical intelligence releases to produce different pack identities.
 
-**Engineering lesson.** The release needed a portable, bounded artifact.
+**Engineering lesson.** A portable, bounded release artifact needs an identity determined by the released intelligence rather than incidental release-time variation.
 
-**Correction.** OIP-0 established the Organizational Intelligence Pack concept.
+**Correction.** The proposed freeze stopped. The release was corrected so identical intelligence produced identical pack identity under the same release rules.
 
-**Measured result.** The pack became the unit for carrying already-released executable intelligence; its contents and format remain internal.
+**Measured result.** OIP-0 established deterministic pack identity as the foundation for later trust and activation work. Pack contents, formats, and identity values remain internal.
 
 ## 10. Runtime execution from the pack — OIP-1A
 
@@ -148,15 +148,15 @@ This history is dependency-ordered rather than date-ordered. Dates will be added
 
 ## 13. Pack authenticity — OIP-1S
 
-**Question.** How can the Runtime reject a pack whose identity is not reproducible or trustworthy?
+**Question.** How can the Runtime determine that an intact pack came from an authorized release source before execution?
 
-**Observed behavior.** A release-time timestamp caused identical intelligence to produce different pack identities.
+**Observed behavior.** Integrity and authenticity solve different problems. Integrity establishes that released bytes are unchanged; it does not by itself establish that their source is trusted.
 
-**Engineering lesson.** Identity must derive deterministically from the released intelligence, not incidental build time.
+**Engineering lesson.** The Runtime needs both unchanged released bytes and evidence that the pack came from an authorized release source.
 
-**Correction.** Independent review rejected the proposed freeze; the timestamp dependency was removed before re-review.
+**Correction.** OIP-1S added the authenticity check at the public architectural level, before execution.
 
-**Measured result.** Pack identity became reproducible under the bounded release process. Digests, payloads, and cryptographic recipes remain internal.
+**Measured result.** The trust side of the released-intelligence chain was closed without publishing signature payloads, key identifiers, trust structures, or verification mechanics.
 
 ## 14. Production shadow — OIP-1D
 

@@ -33,7 +33,7 @@ An answerability benchmark needs:
 
 SALARA separated exploratory corpus results from an official benchmark. Corpus A and Corpus B remain engineering observations. Organizational Answerability now reports **Benchmark normalization in progress** until a versioned instrument can support a defensible headline rate.
 
-The study also kept answerability distinct from paired-path equivalence. Across the two corpora there were 400 paired case executions, an observation count only. It does not mean 400 successful answers. Within reviewed Corpus B, 200 / 200 Execution Equivalence means the compared paths produced the same deterministic result. A shared Answer Not Established result can be equivalent and still unanswerable.
+The study also kept answerability distinct from paired-path evidence. Across the two experimental corpora, 400 paired executions were observed. Corpus A primarily demonstrated deterministic repeatability because its two execution constructions were compositionally equivalent. Corpus B supplied the reviewed direct-authoritative-contract-versus-signed-OIP-resolver/loader comparison, with 200 / 200 equivalent deterministic results. The total does not represent 400 independent path-equivalence tests, 400 unique questions, or 400 successful answers. A shared Answer Not Established result can be equivalent and still unanswerable.
 
 ## Measured result
 

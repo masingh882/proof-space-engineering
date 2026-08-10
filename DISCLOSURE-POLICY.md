@@ -29,7 +29,7 @@ The following require an evidence boundary and prohibited interpretation whereve
 - Runtime AI calls
 - Execution Equivalence
 - Historical answerability percentages
-- Database-independent and disconnected execution
+- Database-independent execution; disconnected-execution architecture only as a direction until dedicated public validation evidence is published
 - The authoring/control-plane database availability incident
 - Production-shadow observations
 - Compass One counts that could be mistaken for platform limits

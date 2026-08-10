@@ -35,9 +35,9 @@ Execution Equivalence asks whether two execution paths produced the same determi
 ## 5. Paired dual-corpus executions — 400
 
 - **Status:** QUALIFIED
-- **Evidence basis:** Two 200-case experimental corpora were each executed across the paired paths.
-- **Safe wording:** The dual-corpus study observed 400 paired case executions across Corpus A and Corpus B.
-- **Avoid:** 400 successful answers; a combined accuracy denominator; an official benchmark population.
+- **Evidence basis:** Across the two experimental corpora, 400 paired executions were observed. Corpus A's two execution constructions were compositionally equivalent and primarily demonstrated deterministic repeatability. Corpus B supplied the reviewed direct-authoritative-contract-versus-signed-OIP-resolver/loader comparison feeding the same deterministic Runtime semantics.
+- **Safe wording:** Corpus A contributed 200 paired repeatability observations. Corpus B contributed 200 paired execution-path comparisons, with 200/200 equivalent deterministic results.
+- **Avoid:** 400 independent execution-path equivalence tests; 400 unique questions; 400 successful answers; a combined accuracy denominator; an official benchmark population.
 
 ## 6. Signed OIP shadow — live
 
@@ -55,10 +55,12 @@ Execution Equivalence asks whether two execution paths produced the same determi
 
 ## 8. Disconnected or air-gapped execution
 
-- **Status:** QUALIFIED
-- **Evidence basis:** Architectural and validation evidence for local execution of an authorized release artifact.
-- **Safe wording:** Released intelligence supports disconnected execution when the authorized pack, activation material, Runtime, and required local evidence conditions are present.
-- **Avoid:** Works in every air-gapped environment without preparation; requires no trust or activation controls; universal deployment certification.
+- **Status:** NOT READY FOR PUBLIC CLAIM
+- **Evidence basis:** The public engineering record does not yet publish dedicated validation evidence for disconnected or air-gapped operation.
+- **Safe wording:** The architecture is designed for disconnected execution of already-released intelligence under the required local conditions, but this has not yet been elevated to a current public capability claim.
+- **Avoid:** Currently substantiated disconnected or air-gapped execution; works in every air-gapped environment; requires no trust or authorization controls; universal deployment certification.
+
+A future report 0004 can establish the public evidence basis before this claim becomes qualified or approved.
 
 ## 9. Historical answerability figures
 
