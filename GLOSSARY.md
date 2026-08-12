@@ -28,6 +28,16 @@ An answer supported by released Organizational Intelligence and produced within 
 
 The authoritative fail-closed result when released intelligence does not establish an answer or the question cannot be safely resolved to it.
 
+## NLQA — Natural-Language Question Answerability
+
+A historical SALARA engineering term used to measure whether naturally phrased questions could reach governed intelligence that SALARA already possessed and could answer through its deterministic Runtime.
+
+NLQA helped expose an early distinction between **possessing governed organizational knowledge** and **making that knowledge accessible through ordinary human language**.
+
+Historical NLQA measurements used different evaluation sets and should not be interpreted as a normalized release-to-release benchmark.
+
+SALARA now uses the broader concept **Organizational Answerability** for ongoing work to measure how effectively governed organizational intelligence can answer legitimate questions while preserving authority, evidence, applicability, and truth-safety boundaries
+
 ## Organizational Answerability
 
 Given governed Organizational Intelligence that establishes an answer, the reliability with which a reasonable natural-language question can reach that intelligence without SALARA exceeding its authority boundary.
